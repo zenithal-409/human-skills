@@ -4,12 +4,12 @@
 
 **A registry of every skill humanity has mastered — 1,065 skills across 19 domains and 6 eras.**
 
-[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://adineo-cmd.github.io/human-skills/)
+[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://zenithal-409.github.io/human-skills/)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Static site](https://img.shields.io/badge/static-site-2ea44f) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?logo=githubactions&logoColor=white)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd/human-skills?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd/human-skills/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd/human-skills?style=flat)](https://github.com/adineo-cmd/human-skills/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-409/human-skills?style=flat&logo=github&label=stars)](https://github.com/zenithal-409/human-skills/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-409/human-skills?style=flat)](https://github.com/zenithal-409/human-skills/commits)
 
-[Live site](https://adineo-cmd.github.io/human-skills/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
+[Live site](https://zenithal-409.github.io/human-skills/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
 
 </div>
 
@@ -81,7 +81,7 @@ public/styles.css      hearth-lit theme
 Every push to `main` builds the site and deploys it to GitHub Pages
 through `.github/workflows/deploy.yml`:
 
-**https://adineo-cmd.github.io/human-skills/**
+**https://zenithal-409.github.io/human-skills/**
 
 ## Data format
 
