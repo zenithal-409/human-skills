@@ -1,23 +1,22 @@
 /* ── humanity/skills ───────────────────────────────────────────────
-   Hearth-lit registry. Accent temperature encodes era:
-   ember → brass → verdigris → glacier → cyan → signal.              */
+   Registry. A six-step grey scale marks the era, light to dark.     */
 
 :root {
-  --bg: #161210;
-  --surface: #1e1815;
-  --raised: #251e1a;
-  --line: #33291f;
-  --line-strong: #4a3a2c;
-  --text: #efe6da;
-  --muted: #a4917c;
-  --faint: #6e5f50;
+  --bg: #131313;
+  --surface: #191919;
+  --raised: #1f1f1f;
+  --line: #2b2b2b;
+  --line-strong: #3d3d3d;
+  --text: #e7e7e7;
+  --muted: #949494;
+  --faint: #616161;
 
-  --era0: #ff8a42;  /* ancient   — ember        */
-  --era1: #e3b25b;  /* classical — brass        */
-  --era2: #7fb08f;  /* medieval  — verdigris    */
-  --era3: #85b8c9;  /* industrial— glacier      */
-  --era4: #6fd8e7;  /* modern    — screen cyan  */
-  --era5: #7be38c;  /* emerging  — signal green */
+  --era0: #e2e2e2;  /* ancient    */
+  --era1: #d2d2d2;  /* classical  */
+  --era2: #c2c2c2;  /* medieval   */
+  --era3: #b2b2b2;  /* industrial */
+  --era4: #a2a2a2;  /* modern     */
+  --era5: #929292;  /* emerging   */
 
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -41,7 +40,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-::selection { background: var(--era0); color: #1a0d04; }
+::selection { background: var(--era0); color: #101010; }
 
 .visually-hidden {
   position: absolute; width: 1px; height: 1px;
@@ -82,7 +81,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .brand-slash { color: var(--era0); }
 .brand-mark {
   width: .6rem; height: .6rem; border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, #ffd9a8, var(--era0) 65%, #b3480e);
+  background: radial-gradient(circle at 35% 35%, #dfdfdf, var(--era0) 65%, #696969);
   box-shadow: 0 0 10px color-mix(in srgb, var(--era0) 65%, transparent);
 }
 
@@ -306,7 +305,7 @@ mark {
   margin: auto;
 }
 .skill-dialog::backdrop {
-  background: color-mix(in srgb, #0a0705 75%, transparent);
+  background: color-mix(in srgb, #070707 75%, transparent);
   backdrop-filter: blur(3px);
 }
 .dialog-body { padding: 2rem 2rem 1.8rem; }
@@ -415,10 +414,10 @@ mark {
 }
 
 @media (max-width: 620px) {
-  .site-header { padding: .7rem 1rem; }
+  .site-header { padding: .7rem 1rem; flex-wrap: wrap; row-gap: .35rem; }
   .brand { font-size: .85rem; }
-  .site-nav { gap: 1rem; }
-  .site-nav a { font-size: .8rem; }
+  .site-nav { gap: .8rem; flex-wrap: wrap; }
+  .site-nav a { font-size: .76rem; }
   .skill-row { grid-template-columns: 2rem minmax(0, 1fr) 4.6rem; }
   .row-era { display: none; }
   .filter-bar { top: 2.9rem; }
